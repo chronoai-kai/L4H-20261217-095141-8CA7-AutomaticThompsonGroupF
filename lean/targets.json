@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-095141-8CA7-AutomaticThompsonGroupF",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3cd7605868511838d14352e353c4dbff64516798656ea47658a5aab5ce1862c0",
+      "source": {
+        "revision": "49ef1d7bb41e6cfb3701a1fd25c182008f0d6977",
+        "path": "README.md",
+        "sha256": "d79cb18234aceda34bef113542b5bd28dbcd9f6ab6cf5dec3dd82f27c1b69143",
+        "authors": [
+          "V. Guba",
+          "M. Sapir"
+        ],
+        "locator": "Kourovka Notebook Problem 21.143, canonical problem record, line 1, statement.text, version 1",
+        "prior_credit": "M. C. B. Zaremsky recorded this as a well-known question in the Kourovka Notebook. Jeremy David Hauze attributes the question to Guba and Sapir. Corwin and coauthors proved autostackability."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does Thompson's group $F$ admit a synchronous automatic structure?",
+          "title": "Is Thompson’s group F automatic?",
+          "value": "An answer would determine whether a finite automaton can select representatives of every element of F with uniform synchronous control of paths to adjacent vertices."
+        },
+        "zh": {
+          "statement": "Thompson 群 $F$ 是否具有同步自动结构？",
+          "title": "Thompson 群 F 是自动群吗？",
+          "value": "这一问要判明，能否用有限自动机为每个群元素选出代表词，使通往相邻顶点的路径在同步行进时始终保持一致有界的距离。"
+        }
+      }
+    }
+  }
 }
